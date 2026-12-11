@@ -1,0 +1,41 @@
+comment_id,comment_text,expected_topics,expected_sentiment,predicted_topics,predicted_sentiment,status,topic_exact_match,sentiment_match
+001,I booked an appointment online in under a minute.,scheduling,positive,scheduling,positive,success,1,1
+002,They couldn't fit me in for another three weeks even though I called multiple times.,scheduling,negative,scheduling|wait_times,negative,success,0,1
+003,I moved my visit from Monday to Thursday.,scheduling,neutral,scheduling,neutral,success,1,1
+004,Rescheduling took one call but the only available slot was a month away.,scheduling,mixed,scheduling|wait_times,mixed,success,0,1
+005,The clinic let me cancel online and confirmed it right away.,scheduling,positive,scheduling,positive,success,1,1
+006,Every time I tried to book online the calendar reset before I could pick a slot.,scheduling,negative,scheduling,negative,success,1,1
+007,I canceled my appointment through the portal.,scheduling,neutral,scheduling,neutral,success,1,1
+008,They finally squeezed me in this week but only after moving my visit twice.,scheduling,mixed,scheduling|wait_times|staff_communication,mixed,success,0,1
+009,There was no wait today. I was called in right away.,wait_times,positive,wait_times,positive,success,1,1
+010,Three people who arrived after me were called in while I sat there for ninety minutes.,wait_times,negative,wait_times,negative,success,1,1
+011,"I waited 15 minutes before being seen, which was about what I expected.",wait_times,neutral,wait_times,neutral,success,1,1
+012,I got into an exam room quickly but sat there alone for an hour before anyone came in.,wait_times,mixed,wait_times,mixed,success,1,1
+013,"I sat down, opened my book, and they called my name before I finished a page. That was a nice surprise.",wait_times,positive,wait_times,positive,success,1,1
+014,Love spending my entire lunch break in the waiting room. Just fantastic.,wait_times,negative,wait_times,negative,success,1,1
+015,The time from check-in to being called back was 12 minutes.,wait_times,neutral,wait_times,neutral,success,1,1
+016,The lab saw me right away but the front desk kept me in line for forty minutes.,wait_times,mixed,wait_times,mixed,success,1,1
+017,The nurse explained each step in plain language and made sure I understood.,staff_communication,positive,staff_communication,positive,success,1,1
+018,The doctor kept cutting me off while I tried to ask a question.,staff_communication,negative,staff_communication,negative,success,1,1
+019,The receptionist told me which floor to go to.,staff_communication,neutral,staff_communication,neutral,success,1,1
+020,"The nurse answered my questions clearly, but the person at the desk wouldn't let me finish speaking.",staff_communication,mixed,staff_communication,mixed,success,1,1
+021,I felt heard for once. She let me finish and repeated back exactly what I meant.,staff_communication,positive,staff_communication,positive,success,1,1
+022,I left more confused than when I arrived. Nobody could tell me what would happen next.,staff_communication,negative,staff_communication,negative,success,1,1
+023,The nurse handed me written instructions and went over them aloud.,staff_communication,neutral,staff_communication,neutral,success,1,1
+024,"The verbal explanation made sense, but the written instructions contradicted it.",staff_communication,mixed,staff_communication,mixed,success,1,1
+025,My bill matched the estimate exactly. I appreciated knowing what I'd owe.,billing,positive,staff_communication|billing,positive,success,0,1
+026,I was charged twice for the same visit.,billing,negative,billing,negative,success,1,1
+027,I paid my usual copay at check-in.,billing,neutral,billing,neutral,success,1,1
+028,The refund came quickly but the original invoice had two wrong charges.,billing,mixed,billing,mixed,success,1,1
+029,I was relieved when the duplicate charge disappeared from my account the same day.,billing,positive,billing,positive,success,1,1
+030,Somehow I owe fifty dollars more than the amount on the estimate.,billing,negative,billing,negative,success,1,1
+031,The statement lists two line items for this visit.,billing,neutral,billing,neutral,success,1,1
+032,The amount due was correct but finding the payment link was a headache.,billing,mixed,billing,mixed,success,1,1
+033,The clinic was spotless and the parking was easy.,other,positive,other,positive,success,1,1
+034,The elevator was broken and the hallway smelled like mildew.,other,negative,other,negative,success,1,1
+035,The clinic entrance faces the parking lot.,other,neutral,other,neutral,success,1,1
+036,The waiting room was clean but it was freezing inside.,other,mixed,other,mixed,success,1,1
+037,I booked online in seconds and was seen right away when I got there.,scheduling|wait_times,positive,scheduling|wait_times,positive,success,1,1
+038,I waited an hour and then got charged for a service I never received.,wait_times|billing,negative,wait_times|billing,negative,success,1,1
+039,"At checkout the receptionist explained the two charges, and I paid the amount shown.",staff_communication|billing,neutral,staff_communication|billing,neutral,success,1,1
+040,"Booking was easy, but I waited an hour and nobody would answer my questions.",scheduling|wait_times|staff_communication,mixed,wait_times|staff_communication,mixed,success,0,1

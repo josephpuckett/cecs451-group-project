@@ -137,7 +137,9 @@ connected. Five fictional demonstration comments were successfully
 classified during a functional check; this is not a formal accuracy
 evaluation.
 
-Larger-dataset evaluation and comparison with a keyword baseline remain.
+On 40 fictional patient comments, Gemini achieved 87.5% exact topic-set
+accuracy and 100% sentiment accuracy. See the [classifier evaluation results]
+(evaluation/RESULTS.md) for the keyword baseline comparison and reproduction steps.
 Requests run sequentially, so larger uploads take longer. API access,
 quotas, and network failures can affect analysis.
 
