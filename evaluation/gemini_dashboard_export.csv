@@ -1,0 +1,41 @@
+comment_id,comment_text,topics,sentiment,status
+001,I booked an appointment online in under a minute.,scheduling,positive,success
+002,They couldn't fit me in for another three weeks even though I called multiple times.,"scheduling, wait times",negative,success
+003,I moved my visit from Monday to Thursday.,scheduling,neutral,success
+004,Rescheduling took one call but the only available slot was a month away.,"scheduling, wait times",mixed,success
+005,The clinic let me cancel online and confirmed it right away.,scheduling,positive,success
+006,Every time I tried to book online the calendar reset before I could pick a slot.,scheduling,negative,success
+007,I canceled my appointment through the portal.,scheduling,neutral,success
+008,They finally squeezed me in this week but only after moving my visit twice.,"scheduling, wait times, staff communication",mixed,success
+009,There was no wait today. I was called in right away.,wait times,positive,success
+010,Three people who arrived after me were called in while I sat there for ninety minutes.,wait times,negative,success
+011,"I waited 15 minutes before being seen, which was about what I expected.",wait times,neutral,success
+012,I got into an exam room quickly but sat there alone for an hour before anyone came in.,wait times,mixed,success
+013,"I sat down, opened my book, and they called my name before I finished a page. That was a nice surprise.",wait times,positive,success
+014,Love spending my entire lunch break in the waiting room. Just fantastic.,wait times,negative,success
+015,The time from check-in to being called back was 12 minutes.,wait times,neutral,success
+016,The lab saw me right away but the front desk kept me in line for forty minutes.,wait times,mixed,success
+017,The nurse explained each step in plain language and made sure I understood.,staff communication,positive,success
+018,The doctor kept cutting me off while I tried to ask a question.,staff communication,negative,success
+019,The receptionist told me which floor to go to.,staff communication,neutral,success
+020,"The nurse answered my questions clearly, but the person at the desk wouldn't let me finish speaking.",staff communication,mixed,success
+021,I felt heard for once. She let me finish and repeated back exactly what I meant.,staff communication,positive,success
+022,I left more confused than when I arrived. Nobody could tell me what would happen next.,staff communication,negative,success
+023,The nurse handed me written instructions and went over them aloud.,staff communication,neutral,success
+024,"The verbal explanation made sense, but the written instructions contradicted it.",staff communication,mixed,success
+025,My bill matched the estimate exactly. I appreciated knowing what I'd owe.,"staff communication, billing",positive,success
+026,I was charged twice for the same visit.,billing,negative,success
+027,I paid my usual copay at check-in.,billing,neutral,success
+028,The refund came quickly but the original invoice had two wrong charges.,billing,mixed,success
+029,I was relieved when the duplicate charge disappeared from my account the same day.,billing,positive,success
+030,Somehow I owe fifty dollars more than the amount on the estimate.,billing,negative,success
+031,The statement lists two line items for this visit.,billing,neutral,success
+032,The amount due was correct but finding the payment link was a headache.,billing,mixed,success
+033,The clinic was spotless and the parking was easy.,other,positive,success
+034,The elevator was broken and the hallway smelled like mildew.,other,negative,success
+035,The clinic entrance faces the parking lot.,other,neutral,success
+036,The waiting room was clean but it was freezing inside.,other,mixed,success
+037,I booked online in seconds and was seen right away when I got there.,"scheduling, wait times",positive,success
+038,I waited an hour and then got charged for a service I never received.,"wait times, billing",negative,success
+039,"At checkout the receptionist explained the two charges, and I paid the amount shown.","staff communication, billing",neutral,success
+040,"Booking was easy, but I waited an hour and nobody would answer my questions.","wait times, staff communication",mixed,success
